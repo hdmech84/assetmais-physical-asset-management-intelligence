@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use or adapt this Skill, please cite AssetMAIS and link to the repository."
+title: "AssetMAIS Physical Asset Management Intelligence"
+type: software
+authors:
+  - name: "AssetMAIS — Asset Management AI Solutions"
+url: "https://www.assetmais.com"
+license: "CC-BY-4.0"
