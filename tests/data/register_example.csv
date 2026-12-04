@@ -1,0 +1,15 @@
+asset_id,station,asset_class,description,manufacturer,serial_number,rated_kw,install_date,criticality,condition_grade
+PS1-P01,PS1,Pump,Duty pump 1,Grundfos,SN-1001,55,2008-05-10,A,3
+PS1-P02,PS1,Pump,Duty pump 2,Grundfos,SN-1002,55,1900-01-01,A,4
+PS1-P02,PS1,Pump,Duty pump 2,Grundfos,SN-1002,55,1900-01-01,A,4
+PS1-M01,PS1,Motor,Motor pump 1,ABB,SN-1101,0,2008-05-10,B,
+PS1-V01,PS1,Valve,Inlet valve,AVK,,,2008-05-10,C,2
+PS2-P01,PS2,Pump,Duty pump 1,KSB,SN-2001,75,2015-02-02,A,unknown
+PS2-P01,PS2,Pump,Duty pump 1,KSB,SN-2001,75,2016-02-02,A,unknown
+PS2-P02,PS2,Pump,Standby pump,KSB,SN-2002,75,,B,2
+PS2-M01,PS2,Motor,Motor pump 1,WEG,SN-2101,75,2015-02-02,Z,3
+PS2-V01,PS2,Valve,Outlet valve,AVK,,,unknown,C,
+PS3-P01,PS3,Pump,Duty pump 1,Xylem,SN-3001,90,2012-07-01,A,3
+PS3-M01,PS3,Motor,Motor pump 1,Siemens,N/A,90,2012-07-01,B,5
+PS3-V01,PS3,Valve,Inlet valve,AVK,,,2029-01-01,,2
+PS3-P09,PS3,Pump,Duty pump 1 (new),Xylem,SN-3001,90,2024-03-15,A,1
