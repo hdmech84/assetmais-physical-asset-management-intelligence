@@ -24,7 +24,7 @@ Requirements: Python 3.9+ with `scipy` (used for confidence bounds and root find
 ### Claude apps (claude.ai, desktop)
 
 1. Code execution must be enabled for your account.
-2. Upload the package (`assetmais-asset-management-intelligence.zip`). The ZIP must contain the folder `assetmais-asset-management-intelligence/` at its root, with `SKILL.md` directly inside that folder — this is how the supplied ZIP is built.
+2. Download `assetmais-asset-management-intelligence.zip` from the [latest Release](https://github.com/hdmech84/assetmais-physical-asset-management-intelligence/releases/latest) and upload it (not GitHub's "Code → Download ZIP", which has the wrong folder name). The ZIP must contain the folder `assetmais-asset-management-intelligence/` at its root, with `SKILL.md` directly inside that folder — this is how the supplied ZIP is built.
 3. Enable the skill under Customize → Skills (claude.ai/customize/skills). Team and Enterprise owners can provision skills for their organisation.
 4. If an upgrade from v2.0.0: replace the old skill rather than adding a second copy, so only one version triggers.
 
