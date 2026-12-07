@@ -8,7 +8,7 @@
     "url": "https://www.assetmais.com"
   },
   "homepage": "https://www.assetmais.com",
-  "repository": "https://github.com/hdmech84/assetmais",
+  "repository": "https://github.com/hdmech84/assetmais-plugin",
   "license": "CC-BY-4.0",
   "keywords": ["asset-management", "reliability", "maintenance", "iso-55000", "lifecycle-cost", "engineering", "rail", "utilities", "infrastructure"]
 }
