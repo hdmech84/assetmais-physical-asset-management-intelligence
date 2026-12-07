@@ -4,14 +4,14 @@ A Claude plugin for physical asset management consulting and analysis: asset dat
 
 Created by AssetMAIS (Asset Management AI Solutions). Licence: CC BY 4.0 — attribution to AssetMAIS (www.assetmais.com) required. Version 2.2.0.
 
-**[⬇ Download the latest release](https://github.com/hdmech84/assetmais/releases/latest)** · [Install](#install) · [How to use it](#how-to-use-it)
+**[⬇ Download the latest release](https://github.com/hdmech84/assetmais-plugin/releases/latest)** · [Install](#install) · [How to use it](#how-to-use-it)
 
 ## Install
 
 ### Claude apps (claude.ai, desktop)
 
 1. Make sure code execution is enabled for your account.
-2. Download **`assetmais.zip`** from the [latest release](https://github.com/hdmech84/assetmais/releases/latest). Don't use GitHub's green "Code → Download ZIP" button: that ZIP has the wrong folder layout and won't install as a skill.
+2. Download **`assetmais.zip`** from the [latest release](https://github.com/hdmech84/assetmais-plugin/releases/latest). Don't use GitHub's green "Code → Download ZIP" button: that ZIP has the wrong folder layout and won't install as a skill.
 3. In Claude, go to **Customize → Skills** (claude.ai/customize/skills), upload `assetmais.zip` and switch **assetmais** on.
 4. Start a new chat and try one of the example prompts below.
 
@@ -22,7 +22,7 @@ If you installed an earlier version (named `assetmais-asset-management-intellige
 Run these two commands inside Claude Code:
 
 ```
-/plugin marketplace add hdmech84/assetmais
+/plugin marketplace add hdmech84/assetmais-plugin
 /plugin install assetmais@assetmais
 ```
 
