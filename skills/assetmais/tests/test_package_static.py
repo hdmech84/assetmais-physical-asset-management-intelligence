@@ -49,8 +49,8 @@ def test_S03_referenced_files_exist():
 def test_S04_versions_consistent():
     fm, _, _, _ = _frontmatter()
     v = re.search(r"version:\s*'?([\d.]+)'?", fm).group(1)
-    assert v == am.__version__ == "2.1.1", (v, am.__version__)
-    assert "## [2.1.1]" in _read("CHANGELOG.md") and "## [2.1.0]" in _read("CHANGELOG.md")
+    assert v == am.__version__ == "2.2.0", (v, am.__version__)
+    assert "## [2.2.0]" in _read("CHANGELOG.md") and "## [2.1.1]" in _read("CHANGELOG.md") and "## [2.1.0]" in _read("CHANGELOG.md")
 
 
 def test_S05_examples_claims_are_backed():

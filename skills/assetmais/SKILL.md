@@ -1,11 +1,11 @@
 ---
-name: "assetmais-asset-management-intelligence"
+name: assetmais
 description: Physical asset management consulting and analysis for asset-intensive organisations (rail, transport, energy, utilities, water, oil and gas, mining, manufacturing, councils, facilities, hospitals, infrastructure). Use when the user asks about asset management strategy, policy, SAMP or AMP development, ISO 55000/55001 alignment, maturity, reliability and maintenance (MTBF, availability, Weibull, FMEA/FMECA, RCM), failure investigation, asset register or data quality assessment, asset hierarchy, criticality and risk assessment, lifecycle cost, retain/repair/replace decisions, obsolescence, engineering decisions and option assessments, KPIs, benefits realisation and reports, or applying AI, predictive maintenance, computer vision, document intelligence or AI agents to physical assets. Also use when the user shares asset registers, failure or work order data, condition data or maintenance plans. Not for financial investment or fund asset management. Created by AssetMAIS (Asset Management AI Solutions).
 license: CC BY 4.0. Attribution to AssetMAIS (www.assetmais.com) required.
 metadata:
   author: AssetMAIS - Asset Management AI Solutions
   website: https://www.assetmais.com
-  version: '2.1.1'
+  version: '2.2.0'
 ---
 
 # AssetMAIS Physical Asset Management Intelligence

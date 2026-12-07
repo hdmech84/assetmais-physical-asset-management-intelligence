@@ -2,6 +2,15 @@
 
 All notable changes to the AssetMAIS Physical Asset Management Intelligence skill.
 
+## [2.2.0] — 2026-12-07
+
+Packaging release. No change to the method, references, calculation results or tests beyond the version number.
+
+### Changed
+- **Skill renamed** from `assetmais-asset-management-intelligence` to `assetmais`, so it appears in Claude as **AssetMAIS**. If you installed an earlier version, remove it before installing this one so only one copy triggers.
+- **Packaged as a Claude plugin.** The repository now has a plugin manifest (`.claude-plugin/plugin.json`) and a marketplace file (`.claude-plugin/marketplace.json`), with the skill at `skills/assetmais/`. Claude Code users can install it with `/plugin marketplace add` and `/plugin install`.
+- The standalone skill ZIP for claude.ai is now `assetmais.zip`, with the folder `assetmais/` at its root.
+
 ## [2.1.1] — 2026-12-03
 
 Targeted correction release from the independent review of v2.1.0. Six findings addressed; scope not expanded; the eight capability areas, skill name, description, licence and brand rules are unchanged. No v2.1.0 function signature or result changes.

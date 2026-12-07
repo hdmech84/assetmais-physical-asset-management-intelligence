@@ -1,0 +1,15 @@
+{
+  "name": "assetmais",
+  "description": "AssetMAIS plugins for physical asset management",
+  "owner": {
+    "name": "AssetMAIS - Asset Management AI Solutions",
+    "url": "https://www.assetmais.com"
+  },
+  "plugins": [
+    {
+      "name": "assetmais",
+      "source": "./",
+      "description": "Physical asset management intelligence: data quality, reliability, lifecycle economics, engineering decisions, risk, strategy and AI for physical assets."
+    }
+  ]
+}
