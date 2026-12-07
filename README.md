@@ -1,10 +1,36 @@
-# AssetMAIS Physical Asset Management Intelligence — v2.1.1
+# AssetMAIS — Physical Asset Management Intelligence
 
-A Claude Skill for physical asset management consulting and analysis: asset data quality, reliability and failure investigation, lifecycle economics, engineering decisions, asset risk, strategic asset management and AI in asset management. It is industry-independent and evidence-led, and does not demonstrate ISO 55001 compliance or replace professional engineering verification.
+A Claude plugin for physical asset management consulting and analysis: asset data quality, reliability and failure investigation, lifecycle economics, engineering decisions, asset risk, strategic asset management and AI in asset management. It is industry-independent and evidence-led, and does not demonstrate ISO 55001 compliance or replace professional engineering verification.
 
-Created by AssetMAIS (Asset Management AI Solutions). Licence: CC BY 4.0 — attribution to AssetMAIS (www.assetmais.com) required.
+Created by AssetMAIS (Asset Management AI Solutions). Licence: CC BY 4.0 — attribution to AssetMAIS (www.assetmais.com) required. Version 2.2.0.
 
-**[⬇ Download the latest release](https://github.com/hdmech84/assetmais-physical-asset-management-intelligence/releases/latest)** · [Installation](#installation) · [How to use it](#how-to-use-it)
+**[⬇ Download the latest release](https://github.com/hdmech84/assetmais/releases/latest)** · [Install](#install) · [How to use it](#how-to-use-it)
+
+## Install
+
+### Claude apps (claude.ai, desktop)
+
+1. Make sure code execution is enabled for your account.
+2. Download **`assetmais.zip`** from the [latest release](https://github.com/hdmech84/assetmais/releases/latest). Don't use GitHub's green "Code → Download ZIP" button: that ZIP has the wrong folder layout and won't install as a skill.
+3. In Claude, go to **Customize → Skills** (claude.ai/customize/skills), upload `assetmais.zip` and switch **assetmais** on.
+4. Start a new chat and try one of the example prompts below.
+
+If you installed an earlier version (named `assetmais-asset-management-intelligence`), remove it first so only one copy is active.
+
+### Claude Code
+
+Run these two commands inside Claude Code:
+
+```
+/plugin marketplace add hdmech84/assetmais
+/plugin install assetmais@assetmais
+```
+
+Restart Claude Code, or run `/reload-plugins`. The skill is then available as `/assetmais:assetmais`, and Claude also uses it automatically for asset management questions. To update later, run `/plugin marketplace update assetmais`.
+
+### Claude API
+
+Upload the `skills/assetmais/` folder with the Skills API and attach it to a container with code execution. `scipy` must already be available in the container, because API skills cannot install packages at runtime. See [Using Agent Skills with the API](https://docs.claude.com/en/docs/build-with-claude/skills-guide).
 
 ## How to use it
 
@@ -26,61 +52,40 @@ What the skill adds compared with a general answer:
 - A decision class (A / B / C) with separate confidence levels, owned actions and review triggers
 - Missing information listed with its effect on the answer, rather than filled with invented data
 
-## What is in the package
+## What it runs and accesses
+
+The skill runs only its own bundled Python calculation library (`skills/assetmais/scripts/assetmais_calc.py`) in Claude's code execution environment, on data you provide in the conversation. It has no hooks, no MCP servers and no network access, and it does not send data anywhere.
+
+## What is in the repository
 
 | Path | Purpose |
 |---|---|
-| `SKILL.md` | Entry point: operating method, non-negotiable rules, decision classification, final quality control |
-| `references/` | Capability references (data, reliability, lifecycle economics, decisions, risk, strategy, AI, reporting, QA, standards register) — loaded only when needed |
-| `examples/` | Six worked examples; every figure in them is reproduced by the test suite |
-| `scripts/assetmais_calc.py` | Tested calculation library (data quality, reliability, lifecycle, decision, strategy and QC functions) |
-| `tests/` | Automated suite (`run_all.py`), the register dataset, and the live-response test protocol |
+| `.claude-plugin/plugin.json` | Plugin manifest (name `assetmais`, shown as AssetMAIS) |
+| `.claude-plugin/marketplace.json` | Lets Claude Code install the plugin straight from this repository |
+| `skills/assetmais/SKILL.md` | Entry point: operating method, non-negotiable rules, decision classification, final quality control |
+| `skills/assetmais/references/` | Capability references (data, reliability, lifecycle economics, decisions, risk, strategy, AI, reporting, QA, standards register), loaded only when needed |
+| `skills/assetmais/examples/` | Six worked examples; every figure in them is reproduced by the test suite |
+| `skills/assetmais/scripts/assetmais_calc.py` | Tested calculation library (data quality, reliability, lifecycle, decision, strategy and QC functions) |
+| `skills/assetmais/tests/` | Automated suite (`run_all.py`), the register dataset, and the live-response test protocol |
 | `CHANGELOG.md` | Version history |
-| `QA-REPORT-v2.1.md` | What changed in v2.1, why, and how it was checked |
-| `CORRECTION-REPORT-v2.1.1.md` | Targeted v2.1.1 corrections from the independent review |
+| `QA-REPORT-v2.1.md`, `CORRECTION-REPORT-v2.1.1.md` | What changed in v2.1 and v2.1.1, and how it was checked |
 
 Requirements: Python 3.9+ with `scipy` (used for confidence bounds and root finding). `pandas` is optional (reading registers from Excel/CSV). The skill needs code execution to run the library.
 
-## Installation
-
-### Claude apps (claude.ai, desktop)
-
-1. Code execution must be enabled for your account.
-2. Download `assetmais-asset-management-intelligence.zip` from the [latest Release](https://github.com/hdmech84/assetmais-physical-asset-management-intelligence/releases/latest) and upload it (not GitHub's "Code → Download ZIP", which has the wrong folder name). The ZIP must contain the folder `assetmais-asset-management-intelligence/` at its root, with `SKILL.md` directly inside that folder — this is how the supplied ZIP is built.
-3. Enable the skill under Customize → Skills (claude.ai/customize/skills). Team and Enterprise owners can provision skills for their organisation.
-4. If upgrading from v2.0.0: replace the old skill rather than adding a second copy, so only one version triggers.
-
-Official guidance: [How to create custom skills](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills).
-
-### Claude Code
-
-Clone into a folder named after the skill (the folder name must match the `name` in `SKILL.md`):
-
-```bash
-git clone https://github.com/hdmech84/assetmais-physical-asset-management-intelligence.git \
-  ~/.claude/skills/assetmais-asset-management-intelligence
-```
-
-For a project install, use `.claude/skills/assetmais-asset-management-intelligence/` in the repository instead. See [Extend Claude with skills](https://code.claude.com/docs/en/skills).
-
-### Claude API
-
-Upload with the Skills API and attach it to a container with code execution; `scipy` must already be available in the container, because API skills cannot install packages at runtime. See [Using Agent Skills with the API](https://docs.claude.com/en/docs/build-with-claude/skills-guide).
-
 ## Verifying an installation
 
-From the skill folder:
+From `skills/assetmais/`:
 
 ```bash
 python tests/run_all.py
 ```
 
-All 87 tests should pass (static checks, library unit tests, regression scenarios from the five v2.0 validation tests, worked examples, edge cases). This verifies the package and library only. To test Claude's live behaviour with the skill, follow `tests/live/live-test-protocol.md` and record the results there.
+All 87 tests should pass (static checks, library unit tests, regression scenarios, worked examples, edge cases). This verifies the package and library only. To test Claude's live behaviour with the skill, follow `tests/live/live-test-protocol.md`.
 
 ## Using the library directly
 
 ```python
-import sys; sys.path.insert(0, "<skill folder>/scripts")
+import sys; sys.path.insert(0, "skills/assetmais/scripts")
 import assetmais_calc as am
 
 am.reconcile_lifecycle({"Retain": dict(capex=0, annual=65000, residual=0),

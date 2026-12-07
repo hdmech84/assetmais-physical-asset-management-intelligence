@@ -27,7 +27,7 @@ from dataclasses import dataclass, field
 from datetime import date, datetime
 from typing import Callable, Dict, Iterable, List, Optional, Sequence, Tuple
 
-__version__ = "2.1.1"
+__version__ = "2.2.0"
 
 # ---------------------------------------------------------------------------
 # 0. Generic helpers

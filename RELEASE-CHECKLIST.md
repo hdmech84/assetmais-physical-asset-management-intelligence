@@ -1,9 +1,9 @@
 # Public Release Checklist
 
-- [ ] Insert exact validated v2.1.1 Skill folder and files.
+- [ ] Raise `version` in `.claude-plugin/plugin.json`, `skills/assetmais/SKILL.md` and `assetmais_calc.__version__` together.
 - [ ] Verify `SKILL.md` metadata, version and referenced paths.
 - [ ] Verify references, examples and calculation resources are present.
-- [ ] Install the ZIP in Claude and confirm activation.
+- [ ] Run `claude plugin validate --profile directory .` and install the ZIP in Claude to confirm activation.
 - [ ] Run regression tests and retain unedited outputs.
 - [ ] Resolve or document known defects.
 - [ ] Confirm CC BY 4.0 attribution and third-party rights.
